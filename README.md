@@ -1,5 +1,7 @@
 # Universal Planning Framework
 
+A free Claude Code plugin that finds the gaps in a plan before the work starts and checks it against 21 known planning mistakes. For people whose plans break halfway through. How it works: [primeline.cc/system/universal-planning-framework](https://primeline.cc/system/universal-planning-framework)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.3.1-green.svg)]()
 [![Works with Claude Code](https://img.shields.io/badge/works%20with-Claude%20Code-orange.svg)]()
